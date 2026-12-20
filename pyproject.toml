@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stock-hold-guard"
+version = "0.1.0"
+description = "Prevent F-commerce overselling: stock holds with expiry, FIFO allocation, stale-listing and return-grading alerts (EN/BN)."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Abu Samet Ibna Haque" }]
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+stock-hold-guard = "stock_hold_guard.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
