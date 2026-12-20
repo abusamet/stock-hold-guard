@@ -1,0 +1,6 @@
+order_id,sku,qty,status,created_at,hold_hours,customer
+ORD-1001,TEE-BLK-M,3,confirmed,2026-12-19T10:00:00+06:00,48,Demo Buyer A
+ORD-1002,TEE-BLK-M,3,pending_confirmation,2026-12-19T12:00:00+06:00,48,Demo Buyer B
+ORD-1003,TEE-BLK-L,1,pending_confirmation,2026-12-17T09:00:00+06:00,48,Demo Buyer C
+ORD-1004,BAG-TAN,2,returned_ungraded,2026-12-18T09:00:00+06:00,48,Demo Buyer D
+ORD-1005,BAG-TAN,1,returned_good,2026-12-19T09:00:00+06:00,48,Demo Buyer E

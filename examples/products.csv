@@ -1,0 +1,4 @@
+sku,name,variant,on_hand,reorder_point,listed,unit_cost
+TEE-BLK-M,Classic Tee,Black / M,5,2,true,450
+TEE-BLK-L,Classic Tee,Black / L,0,2,true,450
+BAG-TAN,Canvas Tote,Tan,12,3,true,300
