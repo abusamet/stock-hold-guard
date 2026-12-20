@@ -1,0 +1,19 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.9", "3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Compile
+        run: python -m compileall -q src tests
+      - name: Test
+        run: python -m unittest discover -s tests -v
+      - name: Smoke CLI
+        run: PYTHONPATH=src python -m stock_hold_guard --products examples/products.csv --holds examples/holds.csv --now 2026-12-20T05:00:00+06:00
